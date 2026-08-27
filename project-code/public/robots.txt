@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://engr-m-ahsanmubarak.vercel.app/sitemap.xml
